@@ -9,16 +9,21 @@
                          <p align="center">
   <img src="https://github.com/geekslib/linux_tutorial/blob/master/wiki/images/1_linux_overview/environment_interpreter.svg" width="380px" height="180px"/></p>                                                    
 
-Environment types:
-* Desktops
-* Window Managers
-* Command line shells
+      Environment types:
+      * Desktops
+      * Window Managers
+      * Command line shells
 
     3) **File Structure** - Organizes the way files are stored on a storage device, eg disk.
 
 <p align="center">
   <img src="https://github.com/geekslib/linux_tutorial/blob/master/wiki/images/1_linux_overview/linux_os_components.svg" width="180px" height="180px"/></p>
 
+- Linux is distributed under GNU General Public License provided by FSF
+   - GNU - GNU is not Unix
+   - FSF - Free Software Foundation
+   - GNU id directed by FSF
 
-
+- Linux follows [POSIX](https://github.com/geekslib/linux_tutorial/wiki/Posix) standards
+  - POSIX - Portable Operating System Interface for UNIX
           

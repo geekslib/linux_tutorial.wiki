@@ -19,10 +19,12 @@
 <p align="center">
   <img src="https://github.com/geekslib/linux_tutorial/blob/master/wiki/images/1_linux_overview/linux_os_components.svg" width="180px" height="180px"/></p>
 
-- Linux is distributed under GNU General Public License provided by FSF
+- Linux is distributed under GNU General Public License provided by FSF.
+   - Most of the open source software that comes with Linux is widely developed by FSF's GNU project.
+   - GNU is directed by FSF
    - GNU - GNU is not Unix
    - FSF - Free Software Foundation
-   - GNU id directed by FSF
+
 
 - Linux follows [POSIX](https://github.com/geekslib/linux_tutorial/wiki/Posix) standards
   - POSIX - Portable Operating System Interface for UNIX

@@ -2,9 +2,11 @@
 - Linux is a free and open-source operating system.
 - It was created by Linus Torvalds.
 - It has 3 major components:
-    1) Kernel - Also called heart of Operating System, is the core program that runs programs and manages hardware devices. more #link to kernal page
-    2) The environment 
-    3) File Structure
+    1) Kernel - Also called heart of Operating System, is the core program that runs programs and manages hardware devices. [more](https://github.com/geekslib/linux_tutorial/wiki/kernel)
+    2) The environment - Provides interface to user<br>
+                       - Receives commands from the user and sends those commands to kernel for execution.
+                       - 
+    3) File Structure - 
 
 
           
